@@ -1,0 +1,15 @@
+model,Family,Accuracy,Precision,Recall,F1-score,ROC-AUC,Mean rank (all metrics)
+Ensemble Stacking,Stacking,4.55,7.05,4.8,4.65,4.8,5.17
+Extra Trees,Bagging,5.2,4.5,6.55,5.8,5.0,5.41
+Multi-level Stacking,Stacking,4.9,7.25,4.9,4.7,6.0,5.55
+Soft Voting,Voting,5.5,5.8,6.3,6.0,5.6,5.84
+Random Forest,Bagging,6.8,6.95,5.95,6.1,4.9,6.14
+Logistic Regression,Baseline,6.4,6.0,7.6,7.0,7.3,6.86
+XGBoost,Boosting,7.2,7.85,6.7,7.0,6.4,7.03
+LightGBM,Boosting,7.55,6.85,6.85,7.45,7.6,7.26
+Classical Stacking,Stacking,7.0,7.25,8.2,7.5,7.5,7.49
+Gradient Boosting,Boosting,8.1,7.25,7.75,7.85,8.6,7.91
+AdaBoost,Boosting,9.3,7.7,9.7,9.15,7.4,8.65
+Bagging,Bagging,9.75,9.8,8.1,9.3,10.7,9.53
+Random Subspace,Bagging,10.35,9.9,9.4,10.1,9.6,9.87
+Decision Tree,Baseline,12.4,10.85,12.2,12.4,13.6,12.29

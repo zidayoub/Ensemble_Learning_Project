@@ -1,0 +1,4 @@
+Family,Accuracy,Precision,Recall,F1-score,ROC-AUC,Mean rank
+Boosting,0.7619,0.7898,0.8582,0.8217,0.8269,1.45
+Bagging,0.761,0.7919,0.8582,0.822,0.8264,1.75
+Baseline,0.7266,0.7803,0.7945,0.7847,0.7172,2.8

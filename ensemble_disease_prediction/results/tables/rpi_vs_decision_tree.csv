@@ -1,0 +1,14 @@
+model,Accuracy,Precision,Recall,F1-score,ROC-AUC
+Random Forest,3.97,2.95,8.93,6.26,7.75
+Ensemble Stacking,4.38,2.98,8.77,6.13,7.73
+Soft Voting,4.5,3.63,7.96,6.01,7.56
+Multi-level Stacking,4.39,2.83,8.75,5.96,7.44
+Extra Trees,4.4,4.45,6.53,5.73,7.65
+XGBoost,3.59,2.56,7.98,5.68,7.33
+LightGBM,3.39,2.32,7.78,5.4,6.73
+Logistic Regression,3.35,2.81,6.76,5.03,7.42
+Bagging,2.92,1.72,7.23,4.88,6.41
+Gradient Boosting,3.46,2.29,6.54,4.8,6.53
+Classical Stacking,3.28,2.12,5.45,3.82,7.09
+Random Subspace,1.23,0.68,3.5,1.94,5.16
+AdaBoost,0.3,-1.57,0.99,-0.39,6.14

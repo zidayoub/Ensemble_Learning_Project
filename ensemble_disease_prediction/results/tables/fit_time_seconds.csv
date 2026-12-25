@@ -1,0 +1,15 @@
+model,mean,median,max
+Decision Tree,0.3,0.3,0.44
+Logistic Regression,0.17,0.17,0.25
+Bagging,1.76,1.75,2.11
+Random Forest,4.2,4.22,4.78
+Extra Trees,3.25,3.28,3.89
+Random Subspace,1.87,1.83,2.24
+AdaBoost,2.25,2.2,2.58
+Gradient Boosting,4.18,3.39,13.61
+XGBoost,1.18,1.12,2.22
+LightGBM,1.1,1.06,2.22
+Soft Voting,0.27,0.27,0.33
+Classical Stacking,0.16,0.14,0.3
+Ensemble Stacking,2.55,2.4,3.32
+Multi-level Stacking,3.23,3.09,4.04

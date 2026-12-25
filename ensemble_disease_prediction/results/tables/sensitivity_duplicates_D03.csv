@@ -1,0 +1,15 @@
+model,D03,D03u,drop (pp)
+Decision Tree,0.9961,0.7848,21.1343
+Logistic Regression,0.8537,0.8376,1.6063
+Bagging,0.9941,0.818,17.6168
+Random Forest,0.9961,0.8311,16.495
+Extra Trees,0.9961,0.8411,15.5005
+Random Subspace,0.9961,0.7917,20.4404
+AdaBoost,0.8976,0.8378,5.9801
+Gradient Boosting,0.9961,0.8016,19.4513
+XGBoost,1.0,0.8313,16.8689
+LightGBM,0.9912,0.828,16.3241
+Soft Voting,0.9649,0.8313,13.3621
+Classical Stacking,0.9268,0.8411,8.5736
+Ensemble Stacking,0.9961,0.8379,15.8174
+Multi-level Stacking,0.9961,0.8246,17.1453

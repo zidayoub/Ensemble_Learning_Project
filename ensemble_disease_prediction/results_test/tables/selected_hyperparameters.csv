@@ -1,0 +1,9 @@
+model,parameter,most_selected,share,all_values
+Decision Tree,max_depth,None,7/10,None:7; 3:2; 5:1
+Decision Tree,min_samples_leaf,5,5/10,5:5; 1:5
+Random Forest,max_features,sqrt,6/10,sqrt:6; 0.5:4
+Random Forest,min_samples_leaf,3,6/10,3:6; 1:4
+Random Forest,n_estimators,200,5/10,200:5; 100:5
+XGBoost,learning_rate,0.05,9/10,0.05:9; 0.1:1
+XGBoost,max_depth,3,6/10,3:6; 5:4
+XGBoost,n_estimators,100,5/10,100:5; 300:5

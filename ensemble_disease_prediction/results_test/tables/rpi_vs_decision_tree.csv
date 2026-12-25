@@ -1,0 +1,3 @@
+model,Accuracy,Precision,Recall,F1-score,ROC-AUC
+Random Forest,4.65,1.54,8.16,4.74,15.38
+XGBoost,4.78,1.26,8.16,4.71,15.47

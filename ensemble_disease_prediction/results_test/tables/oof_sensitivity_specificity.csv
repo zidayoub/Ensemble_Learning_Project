@@ -1,0 +1,7 @@
+dataset,model,sensitivity,specificity,balanced_accuracy,TN,FP,FN,TP
+D02,Decision Tree,0.8242,0.7029,0.7636,97,41,29,136
+D02,Random Forest,0.8606,0.7609,0.8107,105,33,23,142
+D02,XGBoost,0.8606,0.7609,0.8107,105,33,23,142
+D06,Decision Tree,0.7644,0.485,0.6247,81,86,98,318
+D06,Random Forest,0.8558,0.3353,0.5955,56,111,60,356
+D06,XGBoost,0.8558,0.3413,0.5985,57,110,60,356

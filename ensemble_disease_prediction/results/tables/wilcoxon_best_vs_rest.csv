@@ -1,0 +1,40 @@
+metric,reference,versus,mean_diff,p_raw,p_holm
+Accuracy,Ensemble Stacking,Decision Tree,0.0331,0.00391,0.05078
+Accuracy,Ensemble Stacking,Logistic Regression,0.01412,0.69531,1.0
+Accuracy,Ensemble Stacking,Bagging,0.01154,0.01953,0.21484
+Accuracy,Ensemble Stacking,Random Forest,0.00354,0.29688,1.0
+Accuracy,Ensemble Stacking,Extra Trees,0.00014,0.80469,1.0
+Accuracy,Ensemble Stacking,Random Subspace,0.0219,0.00391,0.05078
+Accuracy,Ensemble Stacking,AdaBoost,0.03777,0.02344,0.23438
+Accuracy,Ensemble Stacking,Gradient Boosting,0.00675,0.11719,0.94922
+Accuracy,Ensemble Stacking,XGBoost,0.00602,0.10547,0.94922
+Accuracy,Ensemble Stacking,LightGBM,0.00629,0.10547,0.94922
+Accuracy,Ensemble Stacking,Soft Voting,0.00123,0.76953,1.0
+Accuracy,Ensemble Stacking,Classical Stacking,0.01091,0.23242,1.0
+Accuracy,Ensemble Stacking,Multi-level Stacking,-5e-05,0.84375,1.0
+F1-score,Ensemble Stacking,Decision Tree,0.04171,0.00391,0.05078
+F1-score,Ensemble Stacking,Logistic Regression,0.01433,0.55664,1.0
+F1-score,Ensemble Stacking,Bagging,0.0103,0.13086,1.0
+F1-score,Ensemble Stacking,Random Forest,0.00097,0.66016,1.0
+F1-score,Ensemble Stacking,Extra Trees,0.00224,0.73047,1.0
+F1-score,Ensemble Stacking,Random Subspace,0.02851,0.00391,0.05078
+F1-score,Ensemble Stacking,AdaBoost,0.05877,0.01562,0.17188
+F1-score,Ensemble Stacking,Gradient Boosting,0.00862,0.07422,0.74219
+F1-score,Ensemble Stacking,XGBoost,0.00392,0.23242,1.0
+F1-score,Ensemble Stacking,LightGBM,0.00479,0.49219,1.0
+F1-score,Ensemble Stacking,Soft Voting,0.00272,0.69531,1.0
+F1-score,Ensemble Stacking,Classical Stacking,0.0168,0.10547,0.94922
+F1-score,Ensemble Stacking,Multi-level Stacking,0.0005,1.0,1.0
+ROC-AUC,Ensemble Stacking,Decision Tree,0.05697,0.00195,0.02539
+ROC-AUC,Ensemble Stacking,Logistic Regression,0.00697,0.375,1.0
+ROC-AUC,Ensemble Stacking,Bagging,0.01032,0.00195,0.02539
+ROC-AUC,Ensemble Stacking,Random Forest,-0.0002,0.80859,1.0
+ROC-AUC,Ensemble Stacking,Extra Trees,0.00073,0.96094,1.0
+ROC-AUC,Ensemble Stacking,Random Subspace,0.0174,0.01172,0.12891
+ROC-AUC,Ensemble Stacking,AdaBoost,0.01288,0.14453,1.0
+ROC-AUC,Ensemble Stacking,Gradient Boosting,0.00779,0.17578,1.0
+ROC-AUC,Ensemble Stacking,XGBoost,0.0024,0.21094,1.0
+ROC-AUC,Ensemble Stacking,LightGBM,0.00584,0.16016,1.0
+ROC-AUC,Ensemble Stacking,Soft Voting,0.00125,1.0,1.0
+ROC-AUC,Ensemble Stacking,Classical Stacking,0.0058,0.25391,1.0
+ROC-AUC,Ensemble Stacking,Multi-level Stacking,0.00226,0.34375,1.0

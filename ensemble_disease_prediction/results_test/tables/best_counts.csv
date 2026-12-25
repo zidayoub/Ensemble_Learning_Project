@@ -1,0 +1,4 @@
+model,Accuracy,Precision,Recall,F1-score,ROC-AUC,Total
+XGBoost,2,0,2,1,1,6
+Random Forest,0,1,2,1,1,5
+Decision Tree,0,1,0,0,0,1

@@ -1,0 +1,4 @@
+model,mean,median,max
+Decision Tree,0.32,0.32,0.33
+Random Forest,4.44,4.44,4.5
+XGBoost,1.62,1.62,1.9

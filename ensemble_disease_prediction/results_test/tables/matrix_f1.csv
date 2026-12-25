@@ -1,0 +1,3 @@
+dataset,Decision Tree,Random Forest,XGBoost
+D02,0.7951,0.8377,0.8362
+D06,0.7743,0.8063,0.8073

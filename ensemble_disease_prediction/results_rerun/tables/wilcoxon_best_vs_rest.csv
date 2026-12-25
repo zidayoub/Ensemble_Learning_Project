@@ -1,0 +1,40 @@
+metric,reference,versus,mean_diff,p_raw,p_holm
+Accuracy,Ensemble Stacking,Decision Tree,0.03441,0.00391,0.05078
+Accuracy,Ensemble Stacking,Logistic Regression,0.01543,0.55664,1.0
+Accuracy,Ensemble Stacking,Bagging,0.01286,0.00977,0.10742
+Accuracy,Ensemble Stacking,Random Forest,0.00485,0.05469,0.38281
+Accuracy,Ensemble Stacking,Extra Trees,0.00145,0.73438,1.0
+Accuracy,Ensemble Stacking,Random Subspace,0.02321,0.00391,0.05078
+Accuracy,Ensemble Stacking,AdaBoost,0.03908,0.02344,0.21094
+Accuracy,Ensemble Stacking,Gradient Boosting,0.01002,0.07422,0.44531
+Accuracy,Ensemble Stacking,XGBoost,0.00579,0.02344,0.21094
+Accuracy,Ensemble Stacking,LightGBM,0.0076,0.01953,0.19531
+Accuracy,Ensemble Stacking,Soft Voting,0.0042,0.34766,1.0
+Accuracy,Ensemble Stacking,Classical Stacking,0.01222,0.16016,0.80078
+Accuracy,Ensemble Stacking,Multi-level Stacking,0.00271,0.1875,0.80078
+F1-score,Ensemble Stacking,Decision Tree,0.04301,0.00391,0.05078
+F1-score,Ensemble Stacking,Logistic Regression,0.01562,0.55664,1.0
+F1-score,Ensemble Stacking,Bagging,0.0116,0.06445,0.58008
+F1-score,Ensemble Stacking,Random Forest,0.00226,0.40234,1.0
+F1-score,Ensemble Stacking,Extra Trees,0.00353,0.58984,1.0
+F1-score,Ensemble Stacking,Random Subspace,0.0298,0.00391,0.05078
+F1-score,Ensemble Stacking,AdaBoost,0.06007,0.01172,0.12891
+F1-score,Ensemble Stacking,Gradient Boosting,0.01121,0.05469,0.54688
+F1-score,Ensemble Stacking,XGBoost,0.00431,0.29688,1.0
+F1-score,Ensemble Stacking,LightGBM,0.00609,0.23242,1.0
+F1-score,Ensemble Stacking,Soft Voting,0.00502,0.32227,1.0
+F1-score,Ensemble Stacking,Classical Stacking,0.0181,0.13086,1.0
+F1-score,Ensemble Stacking,Multi-level Stacking,0.00409,0.6875,1.0
+ROC-AUC,Random Forest,Decision Tree,0.05717,0.00195,0.02539
+ROC-AUC,Random Forest,Logistic Regression,0.00717,0.76953,1.0
+ROC-AUC,Random Forest,Bagging,0.01052,0.00195,0.02539
+ROC-AUC,Random Forest,Extra Trees,0.00093,0.46094,1.0
+ROC-AUC,Random Forest,Random Subspace,0.0176,0.02344,0.23438
+ROC-AUC,Random Forest,AdaBoost,0.01308,0.08398,0.67188
+ROC-AUC,Random Forest,Gradient Boosting,0.00807,0.02344,0.23438
+ROC-AUC,Random Forest,XGBoost,0.00242,0.58984,1.0
+ROC-AUC,Random Forest,LightGBM,0.00604,0.00977,0.10742
+ROC-AUC,Random Forest,Soft Voting,0.00102,0.76953,1.0
+ROC-AUC,Random Forest,Classical Stacking,0.006,0.10547,0.73828
+ROC-AUC,Random Forest,Ensemble Stacking,0.00081,0.66016,1.0
+ROC-AUC,Random Forest,Multi-level Stacking,0.00261,0.46094,1.0

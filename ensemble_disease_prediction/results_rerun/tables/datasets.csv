@@ -1,0 +1,12 @@
+ID,Dataset,Disease,Source,Instances,Features,Categorical,Classes,Class counts,Missing cells,Minority %
+D01,Heart Disease (Comprehensive),Heart,Kaggle,918,11,5,2,410 / 508,173,44.7
+D02,Heart Attack Possibility,Heart,Kaggle,303,13,4,2,138 / 165,0,45.5
+D03,Heart Disease Dataset (1025),Heart,Kaggle,1025,13,4,2,499 / 526,0,48.7
+D04,Heart Failure Prediction,Heart,Kaggle/UCI,299,12,0,2,203 / 96,0,32.1
+D05,Liver Disorders (BUPA),Liver,UCI (via PMLB),345,5,0,2,169 / 176,0,49.0
+D06,Indian Liver Patient (ILPD),Liver,UCI/Kaggle,583,10,1,2,167 / 416,41,28.6
+D08,Early-Stage Diabetes Risk,Diabetes,UCI,520,16,15,2,200 / 320,0,38.5
+D09,Pima Indians Diabetes,Diabetes,Kaggle/UCI,768,8,0,2,500 / 268,652,34.9
+D12,Chronic Kidney Disease,Kidney,Kaggle/UCI,400,24,13,2,150 / 250,1012,37.5
+D16,Dermatology (Erythemato-squamous),Skin,UCI (via PMLB),366,34,0,6,112 / 61 / 72 / 49 / 52 / 20,0,5.5
+D03u,Heart Disease Dataset (de-duplicated),Heart,Kaggle,302,13,4,2,138 / 164,0,45.7

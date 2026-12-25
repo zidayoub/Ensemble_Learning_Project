@@ -1,0 +1,4 @@
+metric,datasets,models,friedman_chi2,friedman_p,iman_davenport_F,iman_davenport_p,nemenyi_q0.05,critical_difference,best_model,best_avg_rank
+Accuracy,10,14,39.75507,0.00015,3.96472,2e-05,3.35362,6.27404,Ensemble Stacking,4.05
+F1-score,10,14,35.50751,0.00071,3.38194,0.0002,3.35362,6.27404,Ensemble Stacking,4.5
+ROC-AUC,10,14,45.41423,2e-05,4.83211,0.0,3.35362,6.27404,Random Forest,4.85

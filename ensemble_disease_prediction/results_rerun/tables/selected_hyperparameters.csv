@@ -1,0 +1,25 @@
+model,parameter,most_selected,share,all_values
+AdaBoost,learning_rate,1.0,30/50,1.0:30; 0.1:20
+AdaBoost,n_estimators,50,31/50,50:31; 200:19
+Bagging,max_samples,0.7,31/50,0.7:31; 1.0:19
+Bagging,n_estimators,100,26/50,100:26; 50:24
+Decision Tree,max_depth,None,24/50,None:24; 3:16; 5:10
+Decision Tree,min_samples_leaf,1,31/50,1:31; 5:19
+Extra Trees,max_features,sqrt,29/50,sqrt:29; 0.5:21
+Extra Trees,min_samples_leaf,1,28/50,1:28; 3:22
+Extra Trees,n_estimators,100,28/50,100:28; 200:22
+Gradient Boosting,learning_rate,0.1,27/50,0.1:27; 0.05:23
+Gradient Boosting,max_depth,3,31/50,3:31; 2:19
+Gradient Boosting,n_estimators,200,26/50,200:26; 100:24
+LightGBM,learning_rate,0.05,28/50,0.05:28; 0.1:22
+LightGBM,n_estimators,100,38/50,100:38; 300:12
+LightGBM,num_leaves,7,30/50,7:30; 15:20
+Logistic Regression,C,1.0,21/50,1.0:21; 10.0:16; 0.1:13
+Random Forest,max_features,sqrt,38/50,sqrt:38; 0.5:12
+Random Forest,min_samples_leaf,3,25/50,3:25; 1:25
+Random Forest,n_estimators,100,33/50,100:33; 200:17
+Random Subspace,max_features,0.5,33/50,0.5:33; 0.7:17
+Random Subspace,n_estimators,50,26/50,50:26; 100:24
+XGBoost,learning_rate,0.05,39/50,0.05:39; 0.1:11
+XGBoost,max_depth,3,30/50,3:30; 5:20
+XGBoost,n_estimators,100,30/50,100:30; 300:20

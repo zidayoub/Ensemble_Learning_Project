@@ -1,0 +1,4 @@
+metric,datasets,models,friedman_chi2,friedman_p,iman_davenport_F,iman_davenport_p,nemenyi_q0.05,critical_difference,best_model,best_avg_rank
+Accuracy,2,3,4.0,0.13534,inf,0.0,2.3437,2.3437,XGBoost,1.0
+F1-score,2,3,3.0,0.22313,3.0,0.25,2.3437,2.3437,Random Forest,1.5
+ROC-AUC,2,3,3.0,0.22313,3.0,0.25,2.3437,2.3437,Random Forest,1.5

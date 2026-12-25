@@ -1,0 +1,15 @@
+model,Accuracy,Precision,Recall,F1-score,ROC-AUC,Total
+Extra Trees,3,5,1,1,2,12
+Multi-level Stacking,2,1,2,2,4,11
+Logistic Regression,3,2,0,2,2,9
+XGBoost,1,1,2,2,2,8
+Random Forest,0,1,2,1,2,6
+Classical Stacking,1,1,1,2,1,6
+Ensemble Stacking,1,1,1,1,2,6
+Soft Voting,2,0,2,1,0,5
+Gradient Boosting,0,3,0,0,1,4
+Random Subspace,0,1,0,0,2,3
+AdaBoost,0,0,1,0,2,3
+Decision Tree,0,2,0,0,0,2
+LightGBM,0,2,0,0,0,2
+Bagging,0,0,0,0,0,0

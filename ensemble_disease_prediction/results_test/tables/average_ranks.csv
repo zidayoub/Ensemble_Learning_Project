@@ -1,0 +1,4 @@
+model,Family,Accuracy,Precision,Recall,F1-score,ROC-AUC,Mean rank (all metrics)
+XGBoost,Boosting,1.0,2.0,1.25,1.5,1.5,1.45
+Random Forest,Bagging,2.0,2.0,1.75,1.5,1.5,1.75
+Decision Tree,Baseline,3.0,2.0,3.0,3.0,3.0,2.8
